@@ -1,0 +1,29 @@
+{
+  "finetune_job_id": "e05fa5e3-3f6f-4bcb-b185-83cf2b224d87",
+  "training_experiment_id": "fb419b5b-6877-4953-a413-3d9a7024eaba",
+  "original_model_name": "Qwen/Qwen3.5-4B",
+  "trained_model_name": "adaption_indic_upi_safety_codemix_tra",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "hyperparams": {
+    "lora": true,
+    "lora_r": 16,
+    "n_evals": 5,
+    "n_epochs": 4,
+    "batch_size": "max",
+    "lora_alpha": 32,
+    "lora_dropout": 0,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "learning_rate": 0.00005,
+    "max_grad_norm": 1,
+    "base_model_size": "4B",
+    "train_on_inputs": false,
+    "training_method": "sft",
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj"
+  }
+}

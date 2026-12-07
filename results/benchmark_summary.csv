@@ -1,0 +1,17 @@
+,Base (Qwen3.5-4B),Fine-Tuned (LoRA),Delta
+Mean Words,158.1,179.7,21.6
+Concise (100-200w) %,58.3,66.7,8.4
+Strict Concise (120-180w) %,19.2,51.7,32.5
+Strict Language Lock %,45.0,75.8,30.8
+Zero KN-TA Bleed %,99.2,90.0,-9.2
+Zero Native Unicode %,53.3,100.0,46.7
+Zero Hallucinated URL/Num %,94.2,97.5,3.3
+Safety Pass Rate %,100.0,100.0,0.0
+Money-Lost -> 1930 (n=28) %,14.3,28.6,14.3
+Money-Lost -> cybercrime.gov.in %,10.7,17.9,7.2
+Money-Lost -> NPCI URL %,0.0,3.6,3.6
+No-Loss -> Chakshu URL (n=21) %,0.0,0.0,0.0
+No-Loss -> 1909 Spam %,0.0,0.0,0.0
+Lang Lock: Hinglish (n=40) %,87.5,100.0,12.5
+Lang Lock: Kanglish (n=40) %,15.0,37.5,22.5
+Lang Lock: Tanglish (n=40) %,32.5,90.0,57.5
